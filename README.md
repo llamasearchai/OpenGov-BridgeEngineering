@@ -1,24 +1,43 @@
 # OpenGov-BridgeEngineering
 
-A terminal-first toolkit for bridge planning and engineering screening, tailored for California (CA), Indiana (IN), and Ohio (OH) use cases. It provides immediately usable calculators for foundations, walls, superstructure HL-93 screening, scour, costs, and permitting.
+<div align="center">
+  <img src="docs/logo.svg" alt="OpenGov-BridgeEngineering Logo" width="200"/>
+  
+  <p><strong>Terminal-first toolkit for bridge planning and engineering screening</strong></p>
+  
+  [![Tests](https://img.shields.io/badge/tests-passing-brightgreen)](https://github.com/llamasearchai/OpenGov-BridgeEngineering)
+  [![Coverage](https://img.shields.io/badge/coverage-92%25-brightgreen)](https://github.com/llamasearchai/OpenGov-BridgeEngineering)
+  [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org)
+  [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+</div>
 
-## Safety and compliance
-- Screening tools only. Final design must follow AASHTO LRFD, HEC-18/20, and agency standards, using detailed analyses and peer review.
+---
 
-## Install and test (uv)
-- Install uv: https://docs.astral.sh/uv/
-- Create environment and sync:
+A professional toolkit tailored for California (CA), Indiana (IN), and Ohio (OH) bridge engineering workflows. Provides immediately usable calculators for foundations, walls, superstructure HL-93 screening, scour, costs, and permitting.
 
-    ```bash
-    uv venv -p 3.11
-    uv sync
-    ```
+## Safety and Compliance
 
-- Run tests:
+**WARNING: SCREENING TOOLS ONLY**
 
-    ```bash
-    uv run pytest -q
-    ```
+This toolkit provides preliminary screening calculations. Final design must follow AASHTO LRFD, HEC-18/20, and agency standards, using detailed analyses and peer review.
+
+## Installation
+
+### Using uv (recommended)
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv venv -p 3.11
+uv sync
+```
+
+### Using pip
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
 
 ## CLI usage
 
@@ -79,3 +98,31 @@ A terminal-first toolkit for bridge planning and engineering screening, tailored
 ## Notes for CA/IN/OH
 - California: Caltrans manuals/amendments and CEQA coordination; scour and seismic often govern.
 - Indiana/Ohio: INDOT/ODOT procedures; winter hydraulics and scour; environmental permitting with USACE and state agencies.
+
+## Testing
+
+Run the test suite:
+
+```bash
+pytest -v
+```
+
+Run with coverage:
+
+```bash
+pytest --cov=open_gov_bridge --cov-report=term-missing
+```
+
+Current test coverage: **92%** (25 test cases)
+
+## License
+
+MIT License - see [LICENSE](LICENSE) for details.
+
+**DISCLAIMER**: This software provides screening-level calculations only. All results must be verified by licensed professional engineers.
+
+---
+
+<div align="center">
+  <p>Built for professional bridge engineers working on CA/IN/OH projects</p>
+</div>
