@@ -1,9 +1,9 @@
 # OpenGov-BridgeEngineering
 
 <div align="center">
-  <img src="docs/logo.svg" alt="OpenGov-BridgeEngineering Logo" width="200"/>
+  <img src="docs/logo-horizontal.svg" alt="OpenGov-BridgeEngineering Logo" width="600"/>
   
-  <p><strong>Terminal-first toolkit for bridge planning and engineering screening</strong></p>
+  <br/><br/>
   
   [![Tests](https://img.shields.io/badge/tests-passing-brightgreen)](https://github.com/llamasearchai/OpenGov-BridgeEngineering)
   [![Coverage](https://img.shields.io/badge/coverage-92%25-brightgreen)](https://github.com/llamasearchai/OpenGov-BridgeEngineering)

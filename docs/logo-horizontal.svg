@@ -1,0 +1,40 @@
+<svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Beige background -->
+  <rect width="600" height="200" fill="#F5F5DC"/>
+  
+  <!-- Dark teal circle -->
+  <circle cx="162" cy="100" r="80" fill="#2C5F6F"/>
+  
+  <!-- Suspension bridge icon -->
+  <g transform="translate(162, 100)">
+    <!-- Left tower -->
+    <rect x="-50" y="-20" width="8" height="40" fill="white"/>
+    <rect x="-50" y="-25" width="8" height="3" fill="white"/>
+    
+    <!-- Right tower -->
+    <rect x="15" y="-20" width="8" height="40" fill="white"/>
+    <rect x="15" y="-25" width="8" height="3" fill="white"/>
+    
+    <!-- Cables -->
+    <path d="M -46,-25 Q -15,-45 19,-25" stroke="white" stroke-width="2" fill="none"/>
+    
+    <!-- Vertical suspender cables -->
+    <line x1="-35" y1="-35" x2="-35" y2="-20" stroke="white" stroke-width="1.5"/>
+    <line x1="-25" y1="-40" x2="-25" y2="-20" stroke="white" stroke-width="1.5"/>
+    <line x1="-15" y1="-43" x2="-15" y2="-20" stroke="white" stroke-width="1.5"/>
+    <line x1="-5" y1="-44" x2="-5" y2="-20" stroke="white" stroke-width="1.5"/>
+    <line x1="5" y1="-43" x2="5" y2="-20" stroke="white" stroke-width="1.5"/>
+    
+    <!-- Deck -->
+    <rect x="-50" y="-20" width="73" height="4" fill="white"/>
+  </g>
+  
+  <!-- Foundation circle at bottom -->
+  <circle cx="162" cy="170" r="18" fill="#2C5F6F"/>
+  <circle cx="162" cy="170" r="12" fill="white"/>
+  
+  <!-- Text -->
+  <text x="280" y="85" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#2C5F6F">OpenGov</text>
+  <text x="280" y="135" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#2C5F6F">Bridge</text>
+  <text x="280" y="185" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#2C5F6F">Engineering</text>
+</svg>
